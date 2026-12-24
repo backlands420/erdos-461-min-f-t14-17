@@ -1,0 +1,4 @@
+t=14 Q=10821610800 min_f=8 first_n=360352 count_n_mod_Q=36036 floor(t/2)+1=8
+t=15 Q=10821610800 min_f=8 first_n=360352 count_n_mod_Q=12870 floor(t/2)+1=8
+t=16 Q=10821610800 min_f=9 first_n=360351 count_n_mod_Q=25740 floor(t/2)+1=9
+t=17 Q=21643221600 min_f=9 first_n=2162151 count_n_mod_Q=12870 floor(t/2)+1=9

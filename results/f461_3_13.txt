@@ -1,0 +1,11 @@
+t=3 Q=4 min_f=2 first_n=0 count_n_mod_Q=2 floor(t/2)+1=2
+t=4 Q=36 min_f=3 first_n=3 count_n_mod_Q=12 floor(t/2)+1=3
+t=5 Q=72 min_f=3 first_n=9 count_n_mod_Q=6 floor(t/2)+1=3
+t=6 Q=1800 min_f=4 first_n=56 count_n_mod_Q=60 floor(t/2)+1=4
+t=7 Q=1800 min_f=4 first_n=176 count_n_mod_Q=10 floor(t/2)+1=4
+t=8 Q=88200 min_f=5 first_n=1255 count_n_mod_Q=140 floor(t/2)+1=5
+t=9 Q=176400 min_f=5 first_n=2515 count_n_mod_Q=70 floor(t/2)+1=5
+t=10 Q=529200 min_f=6 first_n=2514 count_n_mod_Q=420 floor(t/2)+1=6
+t=11 Q=529200 min_f=6 first_n=5034 count_n_mod_Q=126 floor(t/2)+1=6
+t=12 Q=64033200 min_f=7 first_n=55433 count_n_mod_Q=2772 floor(t/2)+1=7
+t=13 Q=64033200 min_f=7 first_n=55433 count_n_mod_Q=1386 floor(t/2)+1=7
